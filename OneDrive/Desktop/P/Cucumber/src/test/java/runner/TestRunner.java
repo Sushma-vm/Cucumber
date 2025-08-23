@@ -9,7 +9,9 @@ import io.cucumber.junit.CucumberOptions;
 		features = "Featurefiles",
 		glue = {"stepDefinations","hooks"},
 		tags = "@Smoke or @Sanity",
-		plugin = {"html:target/cucumber.html","com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:"}
+		plugin = {"html:target/cucumber.html",
+				  "json:target/cucumber.json",
+				  "com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:"}
 		
 		)
 public class TestRunner {
