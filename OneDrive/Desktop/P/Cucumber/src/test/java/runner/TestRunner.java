@@ -6,7 +6,7 @@ import io.cucumber.junit.CucumberOptions;
 
 @RunWith(Cucumber.class)
 @CucumberOptions(
-		features = "Featurefiles",
+		features = "classpath:Featurefiles",
 		glue = {"stepDefinations","hooks"},
 		tags = "@Smoke or @Sanity",
 		plugin = {"html:target/cucumber.html",
